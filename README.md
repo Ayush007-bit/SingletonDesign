@@ -113,7 +113,3 @@ This project demonstrates how Singleton can be used in realistic software archit
 It resembles how actual game engines manage shared assets and resources efficiently.
 
 ---
-
-## Author
-
-Ayush
